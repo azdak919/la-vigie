@@ -30,7 +30,7 @@
     "node": ">=22.18"
   },
   "dependencies": {
-    "le-socle": "github:azdak919/le-socle#fd6f5cdd950d9ccf332d2be4dc910db25f194a00",
+    "le-socle": "github:azdak919/le-socle#5383db295867d3b0002d02ed39eb49fce8766faf",
     "marked": "^18.2.0",
     "yaml": "^2.9.1"
   },
